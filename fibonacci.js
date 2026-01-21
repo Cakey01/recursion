@@ -16,10 +16,11 @@ const fibsRec = (n) => {
   }
 
   const prev = fibsRec(n - 1);
-  prev.forEach((number, i) => {
+
+  for (let i in prev) {
     const next = (prev[i] + prev[i - 1]) || 1;
-    fib.push(next)
-  })
+    fib.push(next);
+  }
 
   return fib; 
 }
